@@ -1,6 +1,6 @@
 [tools]
 # common
-"ubi:microsoft/apm" = "latest"
+"github:microsoft/apm" = "latest"
 gh = "latest"
 
 # go
