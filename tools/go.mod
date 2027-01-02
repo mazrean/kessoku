@@ -18,7 +18,7 @@ require (
 	github.com/timakin/bodyclose v0.0.0-20261107224203-8bb60b19bea4
 	github.com/tommy-muehle/go-mnd/v2 v2.5.1
 	github.com/uudashr/iface v1.5.3
-	golang.org/x/exp v0.0.0-20261009195045-ca0d7ba23607
+	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
 	golang.org/x/tools v0.54.0
 )
 
