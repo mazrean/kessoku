@@ -15,11 +15,11 @@ require (
 	github.com/sanposhiho/wastedassign/v2 v2.1.0
 	github.com/sonatard/noctx v0.5.1
 	github.com/tdakkota/asciicheck v0.4.1
-	github.com/timakin/bodyclose v0.0.0-20260923065923-98ded9ab4ef2
+	github.com/timakin/bodyclose v0.0.0-20261107224203-8bb60b19bea4
 	github.com/tommy-muehle/go-mnd/v2 v2.5.1
 	github.com/uudashr/iface v1.5.3
 	golang.org/x/exp v0.0.0-20261009195045-ca0d7ba23607
-	golang.org/x/tools v0.53.0
+	golang.org/x/tools v0.54.0
 )
 
 require (
@@ -46,10 +46,10 @@ require (
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/hashicorp/go-version v1.7.0 // indirect
-	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/text v0.40.0 // indirect
-	honnef.co/go/tools v0.8.1
+	honnef.co/go/tools v0.8.2
 )
 
 tool (
