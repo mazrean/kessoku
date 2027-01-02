@@ -1,17 +1,17 @@
 [tools]
 # common
-"github:microsoft/apm" = "0.33.0"
+"github:microsoft/apm" = "0.42.0"
 gh = "2.102.0"
 
 # go
 go = "1.27.5"
-"go:golang.org/x/tools/gopls" = "0.23.0"
+"go:golang.org/x/tools/gopls" = "0.25.0"
 
 # goreleaser
 goreleaser = "2.18.3"
 
 # skill validation
-uv = "0.13.0"
+uv = "0.14.0"
 "pipx:skills-ref[uvx=true]" = "0.1.1"
 
 [tasks."work:sync"]
