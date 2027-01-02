@@ -3,7 +3,7 @@ module github.com/mazrean/kessoku
 go 1.26.0
 
 require (
-	github.com/alecthomas/kong v1.16.1
+	github.com/alecthomas/kong v1.17.0
 	github.com/google/wire v0.7.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/tools v0.54.0
